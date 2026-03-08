@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: [
+    "playwright",
+    "@browserbasehq/stagehand",
+    "chromadb",
+  ],
 };
 
 export default nextConfig;
